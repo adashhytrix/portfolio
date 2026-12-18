@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Business Assistant SaaS — Laravel Multi-tenant Project | Adarsh Pal</title>
+  <meta name="description" content="AI Business Assistant SaaS is a Laravel 12 multi-tenant lead-management MVP with OpenAI analysis, queues, WhatsApp, and scheduled reports.">
+  <link rel="stylesheet" href="project-detail.css">
+</head>
+<body>
+  <div class="container">
+    <a class="back-link" href="index.html#portfolio">← Back to portfolio</a>
+  </div>
+
+  <header class="hero">
+    <div class="container">
+      <span class="eyebrow">Laravel 12 SaaS MVP</span>
+      <h1>AI Business Assistant SaaS</h1>
+      <p class="lead">A multi-tenant lead-management platform for small businesses, with workspace isolation,
+        lead pipelines, AI-assisted analysis, queued notifications, WhatsApp messaging, and scheduled reports.</p>
+      <div class="actions">
+        <a class="btn" href="https://github.com/adashhytrix/AI-Business-Assistant-SaaS" target="_blank" rel="noopener noreferrer">View GitHub Repository</a>
+        <a class="btn secondary" href="#setup">Setup Instructions</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h2>Project overview</h2>
+      <p>The application is designed for coaching centres, real estate teams, travel agencies, restaurants,
+        and other small businesses. It provides a tenant-aware workspace where leads can be captured,
+        searched, scored, prioritized, and moved through a sales pipeline.</p>
+      <div class="tags">
+        <span class="tag">Laravel 12</span>
+        <span class="tag">PHP 8.2+</span>
+        <span class="tag">Multi-tenancy</span>
+        <span class="tag">OpenAI</span>
+        <span class="tag">Queues</span>
+        <span class="tag">Scheduler</span>
+        <span class="tag">MySQL 8+</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Core capabilities</h2>
+      <div class="feature-grid">
+        <div class="feature"><strong>Workspace isolation</strong>Membership-based tenant separation for business workspaces.</div>
+        <div class="feature"><strong>Lead capture</strong>Public enquiry links, search, pipeline status, intent, priority, and lead scoring.</div>
+        <div class="feature"><strong>AI analysis</strong>OpenAI-powered lead analysis and suggested replies through queued jobs.</div>
+        <div class="feature"><strong>Follow-ups</strong>Scheduled follow-up records and queued email reminders.</div>
+        <div class="feature"><strong>WhatsApp</strong>Encrypted Cloud API credentials and queued outbound text messages.</div>
+        <div class="feature"><strong>Reports</strong>Daily AI sales reports generated from per-business lead aggregates.</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Architecture and implementation</h2>
+      <ul>
+        <li>Tenant-aware business workspaces and membership-based access.</li>
+        <li>Queue-based AI analysis, follow-up email, and WhatsApp processing.</li>
+        <li>Laravel scheduler integration for recurring reminders and daily reports.</li>
+        <li>Encrypted storage for WhatsApp credentials.</li>
+        <li>Subscription plan records for Starter, Professional, and Business tiers.</li>
+        <li>In-memory SQLite test environment for repeatable automated tests.</li>
+      </ul>
+    </section>
+
+    <section class="section" id="setup">
+      <h2>Local setup</h2>
+      <pre><code>composer install
+php artisan key:generate
+php artisan migrate --seed
+npm install
+npm run build</code></pre>
+      <p>Create a MySQL database named <code>ai_business_assistant</code>, copy <code>.env.example</code>
+        to <code>.env</code>, and configure database credentials.</p>
+      <p>Run the application, queue worker, and scheduler in separate terminals:</p>
+      <pre><code>php artisan serve
+php artisan queue:work
+php artisan schedule:work</code></pre>
+    </section>
+
+    <section class="section note">
+      <h2>Current limitations and configuration</h2>
+      <ul>
+        <li>OpenAI, WhatsApp, and email features require credentials and a running queue worker.</li>
+        <li>Billing checkout is not connected because no payment provider was specified.</li>
+        <li>Customer consent, privacy, retention, and external-provider terms must be reviewed before production use.</li>
+        <li>This repository is an MVP/demo project; a public live deployment is not currently listed.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">Developed by Adarsh Pal · <a href="index.html">Portfolio</a></div>
+  </footer>
+</body>
+</html>

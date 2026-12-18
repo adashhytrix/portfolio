@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laravel Admin Dashboard — RBAC & Permission Management | Adarsh Pal</title>
+  <meta name="description" content="Laravel 12 admin dashboard with authentication, role-based access control, permission management, user administration, and REST API authorization.">
+  <link rel="stylesheet" href="project-detail.css">
+</head>
+<body>
+  <div class="container">
+    <a class="back-link" href="index.html#portfolio">← Back to portfolio</a>
+  </div>
+
+  <header class="hero">
+    <div class="container">
+      <span class="eyebrow">Laravel 12 Project</span>
+      <h1>Laravel Admin Dashboard</h1>
+      <p class="lead">A secure role and permission management system with authentication, server-side
+        authorization, user administration, and protected REST API access.</p>
+      <div class="actions">
+        <a class="btn" href="https://github.com/adashhytrix/laravel-admin-dashboard" target="_blank" rel="noopener noreferrer">View GitHub Repository</a>
+        <a class="btn secondary" href="#setup">Setup Instructions</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h2>Project overview</h2>
+      <p>The Laravel Admin Dashboard centralizes administrative operations for users, roles, permissions,
+        profiles, and protected modules. Role-Based Access Control (RBAC) is used to control which users
+        can access pages and perform specific operations.</p>
+      <div class="tags">
+        <span class="tag">Laravel 12</span>
+        <span class="tag">PHP</span>
+        <span class="tag">MySQL</span>
+        <span class="tag">Blade</span>
+        <span class="tag">Bootstrap 5</span>
+        <span class="tag">REST API</span>
+        <span class="tag">RBAC</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Key features</h2>
+      <div class="feature-grid">
+        <div class="feature"><strong>Secure authentication</strong>Admin login, logout, profile, and password workflows.</div>
+        <div class="feature"><strong>Role management</strong>Create, update, view, and manage administrative roles.</div>
+        <div class="feature"><strong>Permission assignment</strong>Assign granular permissions to roles and users.</div>
+        <div class="feature"><strong>User administration</strong>Full CRUD workflows for system users.</div>
+        <div class="feature"><strong>Server-side authorization</strong>Middleware, policies, and authorization checks protect routes.</div>
+        <div class="feature"><strong>REST API protection</strong>Authentication and authorization for API access.</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Project screenshots</h2>
+      <p>Click an image to open a larger preview.</p>
+      <div class="gallery">
+        <article class="gallery-item">
+          <img src="assets/images/dashboard.png" alt="Laravel admin dashboard overview" loading="lazy" data-preview>
+          <div><strong>Admin dashboard</strong><p>Central overview with analytics and operational summaries.</p></div>
+        </article>
+        <article class="gallery-item">
+          <img src="assets/images/login.png" alt="Laravel admin login" loading="lazy" data-preview>
+          <div><strong>Admin login</strong><p>Secure administrator authentication interface.</p></div>
+        </article>
+        <article class="gallery-item">
+          <img src="assets/images/users.png" alt="Laravel user management" loading="lazy" data-preview>
+          <div><strong>User management</strong><p>Create, view, update, and delete system users.</p></div>
+        </article>
+        <article class="gallery-item">
+          <img src="assets/images/roles.png" alt="Laravel role management" loading="lazy" data-preview>
+          <div><strong>Role management</strong><p>Create and manage administrative roles.</p></div>
+        </article>
+        <article class="gallery-item">
+          <img src="assets/images/permissions.png" alt="Laravel permission management" loading="lazy" data-preview>
+          <div><strong>Permission management</strong><p>Assign granular permissions to roles.</p></div>
+        </article>
+        <article class="gallery-item">
+          <img src="assets/images/profile.png" alt="Laravel administrator profile" loading="lazy" data-preview>
+          <div><strong>Admin profile</strong><p>Update administrator profile and account details.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Role and permission model</h2>
+      <p>Permissions are evaluated on the server so UI visibility alone never determines access.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Module</th><th>Permissions</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Users</td><td>View, create, update, delete</td></tr>
+            <tr><td>Roles</td><td>View, create, update, delete</td></tr>
+            <tr><td>Permissions</td><td>View, assign, update</td></tr>
+            <tr><td>Dashboard</td><td>View</td></tr>
+            <tr><td>Profile</td><td>View, update</td></tr>
+            <tr><td>Reports</td><td>View, export</td></tr>
+            <tr><td>Settings</td><td>View, update</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Implementation highlights</h2>
+      <ul>
+        <li>Laravel 12 application structure with Blade and Bootstrap 5 interfaces.</li>
+        <li>Role-based access control with permission assignment and route authorization.</li>
+        <li>Server-side validation and authorization checks for privileged operations.</li>
+        <li>MySQL database integration with migrations and seeders.</li>
+        <li>REST API authentication and authorization functionality.</li>
+        <li>Git and GitHub-based source control.</li>
+      </ul>
+    </section>
+
+    <section class="section" id="setup">
+      <h2>Local setup</h2>
+      <pre><code>git clone https://github.com/adashhytrix/laravel-admin-dashboard.git
+cd laravel-admin-dashboard
+composer install</code></pre>
+      <p>Copy <code>.env.example</code> to <code>.env</code>, configure MySQL credentials, and run:</p>
+      <pre><code>php artisan key:generate
+php artisan migrate
+php artisan db:seed
+php artisan serve</code></pre>
+      <p>Open <code>http://127.0.0.1:8000/admin/login</code>. Check the repository's
+        <code>AdminSeeder.php</code> for demo credentials.</p>
+    </section>
+
+    <section class="section">
+      <h2>Security considerations</h2>
+      <ul>
+        <li>Never commit <code>.env</code> files or database credentials.</li>
+        <li>Validate all incoming requests and enforce authorization on the server.</li>
+        <li>Protect privileged roles from unauthorized role or permission changes.</li>
+        <li>Use HTTPS, disable debug mode, and rotate credentials in production.</li>
+      </ul>
+    </section>
+
+    <section class="section note">
+      <h2>Project status</h2>
+      <p>This repository is a portfolio/demo project. The GitHub repository is the source of truth for
+        the current implementation. A public live deployment is not currently listed.</p>
+    </section>
+  </main>
+
+  <dialog class="image-dialog" id="imageDialog">
+    <button type="button" aria-label="Close image preview">×</button>
+    <img alt="">
+  </dialog>
+
+  <footer>
+    <div class="container">Developed by Adarsh Pal · <a href="index.html">Portfolio</a></div>
+  </footer>
+
+  <script>
+    const dialog = document.getElementById('imageDialog');
+    const preview = dialog.querySelector('img');
+
+    document.querySelectorAll('[data-preview]').forEach(image => {
+      image.addEventListener('click', () => {
+        preview.src = image.src;
+        preview.alt = image.alt;
+        dialog.showModal();
+      });
+    });
+
+    dialog.querySelector('button').addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', event => {
+      if (event.target === dialog) dialog.close();
+    });
+  </script>
+</body>
+</html>

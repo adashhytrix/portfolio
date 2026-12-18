@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SchoolHub — Laravel School Management System | Adarsh Pal</title>
+  <meta name="description" content="SchoolHub is a Laravel 12 school management application for students, teachers, fees, attendance, exams, and reporting.">
+  <link rel="stylesheet" href="project-detail.css">
+</head>
+<body>
+  <div class="container">
+    <a class="back-link" href="index.html#portfolio">← Back to portfolio</a>
+  </div>
+
+  <header class="hero">
+    <div class="container">
+      <span class="eyebrow">Laravel 12 Project</span>
+      <h1>SchoolHub — School Management System</h1>
+      <p class="lead">A database-driven school administration application for managing students, teachers,
+        fees, attendance, exams, and operational dashboard summaries.</p>
+      <div class="actions">
+        <a class="btn" href="https://github.com/adashhytrix/school-laravel-project" target="_blank" rel="noopener noreferrer">View GitHub Repository</a>
+        <a class="btn secondary" href="#setup">Setup Instructions</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h2>Project overview</h2>
+      <p>SchoolHub is a complete Laravel application built around common school administration workflows.
+        It combines authentication, CRUD management, database relationships, search/filtering, payment
+        tracking, attendance marking, and exam result processing in one system.</p>
+      <div class="tags">
+        <span class="tag">Laravel 12</span>
+        <span class="tag">PHP 8.2+</span>
+        <span class="tag">Laravel Breeze</span>
+        <span class="tag">Blade</span>
+        <span class="tag">Tailwind CSS</span>
+        <span class="tag">Vite</span>
+        <span class="tag">SQLite / MySQL</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Core modules</h2>
+      <div class="feature-grid">
+        <div class="feature"><strong>Dashboard</strong>Statistics, recent students, fee, exam, and attendance summaries.</div>
+        <div class="feature"><strong>Students</strong>Full CRUD, class assignment, search, and filtering.</div>
+        <div class="feature"><strong>Teachers</strong>Full CRUD, subject and class assignment.</div>
+        <div class="feature"><strong>Fees</strong>Invoices, payment tracking, and collection summary.</div>
+        <div class="feature"><strong>Attendance</strong>Bulk class attendance marking by date.</div>
+        <div class="feature"><strong>Exams</strong>Exam scheduling, marks entry, and automatic grades.</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Implementation highlights</h2>
+      <ul>
+        <li>Laravel 12 application structure with Breeze Blade authentication.</li>
+        <li>Tailwind CSS and Vite for frontend asset compilation.</li>
+        <li>SQLite for fast local setup with MySQL-ready environment configuration.</li>
+        <li>Database migrations and seeders for repeatable setup and demo data.</li>
+        <li>CRUD workflows for school records and operational data.</li>
+      </ul>
+    </section>
+
+    <section class="section" id="setup">
+      <h2>Local setup</h2>
+      <pre><code>composer install
+npm install
+npm run build
+php artisan migrate --seed
+php artisan serve</code></pre>
+      <p>Open <code>http://127.0.0.1:8000</code>. The repository includes demo credentials in its README.</p>
+    </section>
+
+    <section class="section note">
+      <h2>Project status</h2>
+      <p>This repository is a portfolio/demo project. The GitHub repository is the source of truth for the
+        current implementation. A public live deployment is not currently listed.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">Developed by Adarsh Pal · <a href="index.html">Portfolio</a></div>
+  </footer>
+</body>
+</html>
