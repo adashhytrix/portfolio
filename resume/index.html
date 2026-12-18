@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adarsh Pal — Resume</title>
+  <meta name="description" content="View or download Adarsh Pal's Laravel Developer resume.">
+  <link rel="stylesheet" href="../project-detail.css">
+  <style>
+    .resume-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin: 1.25rem 0;
+    }
+
+    .resume-toolbar p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .resume-viewer {
+      width: 100%;
+      height: min(78vh, 1000px);
+      min-height: 680px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: #fff;
+    }
+
+    @media (max-width: 600px) {
+      .resume-viewer {
+        min-height: 520px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a class="back-link" href="../index.html#contact">← Back to portfolio</a>
+  </div>
+
+  <header class="hero">
+    <div class="container">
+      <span class="eyebrow">Laravel Developer Resume</span>
+      <h1>Adarsh Pal — Resume</h1>
+      <p class="lead">View the resume in your browser or download the PDF for recruiters and hiring teams.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="resume-toolbar">
+      <p>For the best viewing experience, open the PDF in a new tab.</p>
+      <a class="btn" href="Adarsh-Pal-Resume.pdf" target="_blank" rel="noopener noreferrer"
+        download="Adarsh-Pal-Resume.pdf">Download PDF</a>
+    </div>
+    <embed class="resume-viewer" src="Adarsh-Pal-Resume.pdf" type="application/pdf">
+  </main>
+
+  <footer>
+    <div class="container">Developed by Adarsh Pal · <a href="../index.html">Portfolio</a></div>
+  </footer>
+</body>
+</html>

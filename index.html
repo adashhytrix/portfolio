@@ -7,15 +7,15 @@
   <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
   <link rel="apple-touch-icon" sizes="192x192" href="assets/icon-192.png">
 
-  <title>Adarsh Pal | Laravel Developer</title>
+  <title>Adarsh Pal – Laravel Developer</title>
   <meta name="description"
-    content="Adarsh Pal is a Laravel Developer specializing in PHP, Laravel, REST API development, MySQL, React.js, and scalable web application development.">
+    content="Laravel, PHP, REST API Developer in India">
   <meta name="keywords"
     content="Adarsh Pal, Laravel Developer, PHP Developer, React.js Developer, MySQL, REST API Development, Web Applications">
   <meta name="author" content="Adarsh Pal">
   <link rel="canonical" href="https://adashhytrix.github.io/portfolio/">
 
-  <meta property="og:title" content="Adarsh Pal | Laravel Developer">
+  <meta property="og:title" content="Adarsh Pal – Laravel Developer">
   <meta property="og:description"
     content="Adarsh Pal is a Laravel Developer specializing in PHP, Laravel, REST API development, MySQL, React.js, and scalable web application development.">
   <meta property="og:type" content="website">
@@ -29,7 +29,7 @@
   <link rel="manifest" href="site.webmanifest">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Adarsh Pal | Laravel Developer">
+  <meta name="twitter:title" content="Adarsh Pal – Laravel Developer">
   <meta name="twitter:description"
     content="Adarsh Pal is a Laravel Developer specializing in PHP, Laravel, REST API development, MySQL, React.js, and scalable web application development.">
   <meta name="twitter:image" content="https://adashhytrix.github.io/portfolio/assets/preview.png">
@@ -117,7 +117,7 @@
       background: var(--bg-dark);
       display: flex;
       align-items: center;
-      justify-content: flex-start;
+      justify-content: center;
       flex-direction: column;
       gap: 1.5rem;
       transition: opacity 0.6s ease, visibility 0.6s ease;
@@ -136,14 +136,6 @@
       border-top-color: var(--accent-2);
       border-radius: 50%;
       animation: spin 0.9s linear infinite;
-    }
-
-    .loader-text {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 0.85rem;
-      letter-spacing: 0.3em;
-      text-transform: uppercase;
-      color: var(--text-muted);
     }
 
     @keyframes spin {
@@ -1111,6 +1103,19 @@
       margin-bottom: 1rem;
     }
 
+    .portfolio-body .project-problem {
+      padding: 0.75rem;
+      border-left: 3px solid var(--accent-2);
+      border-radius: 8px;
+      background: rgba(34, 211, 238, 0.06);
+      color: var(--text);
+      line-height: 1.55;
+    }
+
+    .project-problem strong {
+      color: var(--accent-2);
+    }
+
     .project-priority {
       display: inline-block;
       margin-bottom: 0.75rem;
@@ -1455,9 +1460,8 @@
 <body>
 
   <!-- Preloader -->
-  <div id="preloader">
+  <div id="preloader" aria-hidden="true">
     <div class="loader-ring"></div>
-    <span class="loader-text">Loading experience</span>
   </div>
 
   <!-- Cursor glow -->
@@ -1506,6 +1510,9 @@
         </a>
         <a href="#portfolio" class="btn-outline-custom">
           <i class="bi bi-grid"></i>View Projects
+        </a>
+        <a href="resume/index.html" target="_blank" rel="noopener noreferrer" class="btn-outline-custom">
+          <i class="bi bi-file-earmark-arrow-down"></i>Download Resume
         </a>
       </div>
     </div>
@@ -1634,32 +1641,30 @@
     <div class="container-custom">
       <div class="section-header reveal">
         <span class="section-label">Career Journey</span>
-        <h2 class="section-title">Development Experience</h2>
-        <p class="section-desc">Practical experience developing Laravel applications, backend features, APIs,
-          databases, and business workflows.</p>
+        <h2 class="section-title">Professional Experience</h2>
+        <p class="section-desc">Laravel and PHP development experience across web applications, REST APIs,
+          database-driven modules, and business workflows.</p>
       </div>
       <div class="experience-grid">
         <article class="experience-card reveal">
           <span class="experience-date">March 2023 – Present</span>
-          <h3>Hytrix Technology</h3>
-          <p class="experience-role">Laravel Developer</p>
+          <h3>Laravel Developer – Hytrix Technology</h3>
           <ul>
-            <li>Developed Laravel-based web applications, REST APIs, and admin dashboards.</li>
-            <li>Worked with MySQL database management, authentication, and CRUD operations.</li>
-            <li>Implemented role and permission management and API integrations.</li>
-            <li>Improved application performance and maintained reliable business workflows.</li>
+            <li>Developed Laravel-based web applications and REST APIs.</li>
+            <li>Built admin dashboards and database-driven modules.</li>
+            <li>Implemented authentication, CRUD operations, and role-based permissions.</li>
+            <li>Worked with PHP, Laravel, MySQL, JavaScript, and Git.</li>
           </ul>
         </article>
 
         <article class="experience-card reveal reveal-delay-1">
           <span class="experience-date">March 2022 – Present</span>
-          <h3>Immortal Technology</h3>
-          <p class="experience-role">PHP / Laravel Developer</p>
+          <h3>PHP / Laravel Developer – Immortal Technology</h3>
           <ul>
-            <li>Worked on PHP and Laravel web applications and backend functionalities.</li>
-            <li>Implemented CRUD operations and integrated MySQL databases.</li>
-            <li>Fixed bugs and improved existing application features.</li>
-            <li>Built practical problem-solving and web development experience.</li>
+            <li>Developed and maintained PHP and Laravel applications.</li>
+            <li>Implemented backend features and MySQL database operations.</li>
+            <li>Fixed bugs and improved existing application functionality.</li>
+            <li>Worked on CRUD modules, form validation, and responsive web interfaces.</li>
           </ul>
         </article>
       </div>
@@ -1707,12 +1712,14 @@
         <article class="portfolio-card reveal" data-category="laravel">
           <div class="portfolio-thumb">
             <img src="assets/project-screenshots/admin-dashboard.webp"
-              alt="Laravel Admin Dashboard project screenshot" loading="lazy">
+              alt="Laravel Admin Dashboard project screenshot" width="1187" height="860"
+              loading="lazy" decoding="async">
           </div>
           <div class="portfolio-body">
             <h5>Laravel Admin Dashboard</h5>
             <span class="project-priority">Priority: High</span>
-            <p>A secure Laravel admin system for managing users, roles, permissions, and protected application modules.</p>
+            <p class="project-problem"><strong>Business problem:</strong> Businesses need a secure centralized
+              system to manage users, roles, permissions, and protected modules without relying on unsafe manual access controls.</p>
             <ul class="project-features">
               <li>Role &amp; Permission Management</li>
               <li>User Management</li>
@@ -1736,13 +1743,14 @@
         <article class="portfolio-card reveal reveal-delay-1" data-category="laravel">
           <div class="portfolio-thumb">
             <img src="assets/project-screenshots/qr-food-menu.webp"
-              alt="QR Food Menu SaaS project screenshot" loading="lazy">
+              alt="QR Food Menu SaaS project screenshot" width="1075" height="860"
+              loading="lazy" decoding="async">
           </div>
           <div class="portfolio-body">
             <h5>QR Food Menu SaaS</h5>
             <span class="project-priority">Priority: High</span>
-            <p>A multi-restaurant QR menu and ordering platform for digital menus, table orders, kitchen workflows,
-              payments, and restaurant administration.</p>
+            <p class="project-problem"><strong>Business problem:</strong> Restaurants need a fast, contactless way
+              to display menus, accept table orders, coordinate kitchen work, and manage restaurant operations from one system.</p>
             <ul class="project-features">
               <li>QR Code Menu</li>
               <li>Online Food Ordering</li>
@@ -1765,13 +1773,14 @@
         <article class="portfolio-card reveal reveal-delay-2" data-category="laravel">
           <div class="portfolio-thumb">
             <img src="assets/project-screenshots/ai-business-assistant.webp"
-              alt="AI Business Assistant SaaS project screenshot" loading="lazy">
+              alt="AI Business Assistant SaaS project screenshot" width="1147" height="860"
+              loading="lazy" decoding="async">
           </div>
           <div class="portfolio-body">
             <h5>AI Business Assistant SaaS</h5>
             <span class="project-priority">Priority: High</span>
-            <p>A multi-tenant AI lead-management SaaS for business automation, customer enquiries, follow-ups,
-              and sales reporting.</p>
+            <p class="project-problem"><strong>Business problem:</strong> Small businesses lose leads and waste time
+              when enquiries, follow-ups, customer data, and sales reports are managed across disconnected tools.</p>
             <ul class="project-features">
               <li>AI Integration</li>
               <li>Business Automation</li>
@@ -1838,11 +1847,10 @@
           <h5>WhatsApp Contact</h5>
           <p>Start a Conversation</p>
         </a>
-        <a href="https://drive.google.com/uc?export=download&id=1PRUuEEDdJjsECnq6nYu2x06uvWpcj0E6"
-          target="_blank" rel="noopener noreferrer" class="contact-card reveal">
+        <a href="resume/index.html" target="_blank" rel="noopener noreferrer" class="contact-card reveal">
           <div class="contact-icon resume"><i class="bi bi-file-earmark-arrow-down"></i></div>
-          <h5>Download Resume</h5>
-          <p>View My CV</p>
+          <h5>View & Download Resume</h5>
+          <p>Open PDF Resume</p>
         </a>
         <a href="mailto:adarshpalcsjm1@gmail.com?subject=Laravel%20Developer%20Opportunity"
           class="contact-card reveal reveal-delay-1">
