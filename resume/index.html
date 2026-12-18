@@ -21,6 +21,12 @@
       color: var(--muted);
     }
 
+    .resume-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
     .resume-viewer {
       width: 100%;
       height: min(78vh, 1000px);
@@ -28,6 +34,19 @@
       border: 1px solid var(--border);
       border-radius: 14px;
       background: #fff;
+    }
+
+    .resume-fallback {
+      margin-top: 1rem;
+      padding: 1.25rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      color: var(--muted);
+    }
+
+    .resume-fallback p {
+      margin: 0 0 0.75rem;
     }
 
     @media (max-width: 600px) {
@@ -53,10 +72,23 @@
   <main class="container">
     <div class="resume-toolbar">
       <p>For the best viewing experience, open the PDF in a new tab.</p>
-      <a class="btn" href="Adarsh-Pal-Resume.pdf" target="_blank" rel="noopener noreferrer"
-        download="Adarsh-Pal-Resume.pdf">Download PDF</a>
+      <div class="resume-actions">
+        <a class="btn secondary" href="Adarsh-Pal-Resume.pdf" target="_blank"
+          rel="noopener noreferrer">Open PDF</a>
+        <a class="btn" href="Adarsh-Pal-Resume.pdf" download="Adarsh-Pal-Resume.pdf">Download PDF</a>
+      </div>
     </div>
-    <embed class="resume-viewer" src="Adarsh-Pal-Resume.pdf" type="application/pdf">
+    <iframe class="resume-viewer" src="Adarsh-Pal-Resume.pdf#toolbar=1&amp;navpanes=0"
+      title="Adarsh Pal resume PDF">
+    </iframe>
+    <div class="resume-fallback">
+      <p>If the PDF preview is not displayed by your browser, use either button below:</p>
+      <div class="resume-actions">
+        <a class="btn secondary" href="Adarsh-Pal-Resume.pdf" target="_blank"
+          rel="noopener noreferrer">Open Resume PDF</a>
+        <a class="btn" href="Adarsh-Pal-Resume.pdf" download="Adarsh-Pal-Resume.pdf">Download Resume PDF</a>
+      </div>
+    </div>
   </main>
 
   <footer>
