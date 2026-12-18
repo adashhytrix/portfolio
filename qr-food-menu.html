@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QR Food Menu SaaS — Laravel Restaurant Ordering Platform | Adarsh Pal</title>
+  <meta name="description" content="QR Food Menu is a Laravel 12 multi-restaurant QR menu and ordering platform with table orders, kitchen workflows, payments, subscriptions, and restaurant administration.">
+  <link rel="stylesheet" href="project-detail.css">
+</head>
+<body>
+  <div class="container">
+    <a class="back-link" href="index.html#portfolio">← Back to portfolio</a>
+  </div>
+
+  <header class="hero">
+    <div class="container">
+      <span class="eyebrow">Laravel 12 SaaS Project</span>
+      <h1>QR Food Menu SaaS</h1>
+      <p class="lead">A multi-restaurant QR menu and ordering platform with public digital menus,
+        table-based checkout, kitchen order management, restaurant administration, subscriptions, and reports.</p>
+      <div class="actions">
+        <a class="btn" href="https://github.com/adashhytrix/qr-food-menu" target="_blank" rel="noopener noreferrer">View GitHub Repository</a>
+        <a class="btn secondary" href="#setup">Setup Instructions</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h2>Project overview</h2>
+      <p>QR Food Menu is designed for restaurants that want customers to browse menus, place table orders,
+        submit payment references, and receive order confirmations from a mobile-friendly QR experience.
+        Restaurant owners and staff receive dedicated dashboards for operations.</p>
+      <div class="tags">
+        <span class="tag">Laravel 12</span>
+        <span class="tag">PHP 8.2+</span>
+        <span class="tag">MySQL / SQLite</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">QR Ordering</span>
+        <span class="tag">Payments</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Core capabilities</h2>
+      <div class="feature-grid">
+        <div class="feature"><strong>QR Code Menu</strong>Public restaurant menus and table-specific QR links.</div>
+        <div class="feature"><strong>Online Ordering</strong>Category browsing, cart, checkout, and order confirmation.</div>
+        <div class="feature"><strong>Kitchen Management</strong>Kitchen display and order status workflow.</div>
+        <div class="feature"><strong>Restaurant Admin</strong>Products, categories, tables, staff, reports, and payments.</div>
+        <div class="feature"><strong>Staff Roles</strong>Manager, kitchen, and waiter dashboards with role-specific tools.</div>
+        <div class="feature"><strong>Subscriptions</strong>Plan feature access and super-admin subscription monitoring.</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Project screenshot</h2>
+      <div class="gallery">
+        <article class="gallery-item">
+          <img src="assets/project-screenshots/qr-food-menu.webp"
+            alt="QR Food Menu SaaS project screenshot" loading="lazy">
+          <div><strong>Restaurant ordering system</strong><p>QR menu, food ordering, and restaurant operations interface.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Implementation highlights</h2>
+      <ul>
+        <li>Laravel 12 application with public and authenticated restaurant workflows.</li>
+        <li>Table-specific QR links for customer ordering.</li>
+        <li>Kitchen, waiter, manager, restaurant owner, and super-admin roles.</li>
+        <li>Counter-payment and UPI checkout support.</li>
+        <li>Subscription plans and payment tracking.</li>
+        <li>Database migrations, seeders, demo accounts, and automated tests.</li>
+      </ul>
+    </section>
+
+    <section class="section" id="setup">
+      <h2>Local setup</h2>
+      <pre><code>composer run setup
+php artisan storage:link
+php artisan serve</code></pre>
+      <p>For a complete demo database, run:</p>
+      <pre><code>php artisan migrate:fresh --seed</code></pre>
+      <p>Configure database, mail, and deployment values in <code>.env</code>. The repository README
+        includes demo accounts and route information.</p>
+    </section>
+
+    <section class="section note">
+      <h2>Project status</h2>
+      <p>The repository includes a demo video and setup instructions. A public live deployment is not
+        currently listed, so the GitHub repository is the primary source for project access.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">Developed by Adarsh Pal · <a href="index.html">Portfolio</a></div>
+  </footer>
+</body>
+</html>

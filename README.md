@@ -7,13 +7,13 @@ administration, database-driven workflows, and SaaS products.
 
 - [Laravel Admin Dashboard](./laravel-admin-dashboard.html) — Authentication, RBAC, permission
   management, user administration, and REST API authorization.
-- [SchoolHub — School Management System](./school-laravel-project.html) — Student, teacher, fee,
-  attendance, and exam management built with Laravel 12.
+- [QR Food Menu SaaS](./qr-food-menu.html) — Multi-restaurant QR menus, table ordering, kitchen workflows,
+  payments, subscriptions, and restaurant administration.
 - [AI Business Assistant SaaS](./ai-business-assistant-saas.html) — Multi-tenant lead management with
   OpenAI analysis, queued follow-ups, WhatsApp messaging, and scheduled reports.
 
 ## Source repositories
 
 - [Laravel Admin Dashboard](https://github.com/adashhytrix/laravel-admin-dashboard)
-- [SchoolHub](https://github.com/adashhytrix/school-laravel-project)
+- [QR Food Menu](https://github.com/adashhytrix/qr-food-menu)
 - [AI Business Assistant SaaS](https://github.com/adashhytrix/AI-Business-Assistant-SaaS)
