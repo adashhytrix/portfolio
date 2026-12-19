@@ -1304,109 +1304,6 @@
       overflow-wrap: anywhere;
     }
 
-    .contact-form {
-      max-width: 760px;
-      margin: 2.5rem auto 0;
-      padding: 1.75rem;
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-    }
-
-    .contact-form h3 {
-      margin: 0 0 0.35rem;
-      font-family: 'Space Grotesk', sans-serif;
-    }
-
-    .contact-form > p {
-      margin: 0 0 1.5rem;
-      color: var(--text-muted);
-      font-size: 0.92rem;
-    }
-
-    .form-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 1rem;
-    }
-
-    .form-field {
-      display: flex;
-      flex-direction: column;
-      gap: 0.45rem;
-    }
-
-    .form-field.full {
-      grid-column: 1 / -1;
-    }
-
-    .form-field label {
-      color: var(--text);
-      font-size: 0.88rem;
-      font-weight: 600;
-    }
-
-    .form-field input,
-    .form-field textarea {
-      width: 100%;
-      padding: 0.75rem 0.85rem;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      background: rgba(0, 0, 0, 0.22);
-      color: var(--text);
-      font: inherit;
-      outline: none;
-      transition: var(--transition);
-    }
-
-    .form-field textarea {
-      min-height: 130px;
-      resize: vertical;
-    }
-
-    .form-field input:focus,
-    .form-field textarea:focus {
-      border-color: rgba(99, 102, 241, 0.7);
-      box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
-    }
-
-    .contact-form button {
-      width: 100%;
-      margin-top: 1rem;
-      padding: 0.85rem 1.2rem;
-      border: 0;
-      border-radius: 10px;
-      background: var(--gradient);
-      color: #fff;
-      font: inherit;
-      font-weight: 700;
-      cursor: pointer;
-      transition: var(--transition);
-    }
-
-    .contact-form button:hover {
-      transform: translateY(-2px);
-      box-shadow: var(--glow);
-    }
-
-    .form-status {
-      min-height: 1.5rem;
-      margin: 0.75rem 0 0;
-      color: var(--text-muted);
-      font-size: 0.88rem;
-      text-align: center;
-    }
-
-    @media (max-width: 600px) {
-      .form-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .form-field.full {
-        grid-column: auto;
-      }
-    }
-
     @media (max-width: 480px) {
       :root {
         --nav-h: 64px;
@@ -1500,13 +1397,8 @@
       }
 
       .service-card,
-      .portfolio-body,
-      .contact-form {
+      .portfolio-body {
         padding: 1.25rem;
-      }
-
-      .contact-form {
-        margin-top: 2rem;
       }
 
       footer {
@@ -2018,31 +1910,6 @@
         </a>
       </div>
 
-      <form class="contact-form reveal" id="contactForm" action="mailto:adarshpalcsjm1@gmail.com"
-        method="post" enctype="text/plain">
-        <h3>Send Me a Message</h3>
-        <p>Complete the form and your email app will open with the message ready to send.</p>
-        <div class="form-grid">
-          <div class="form-field">
-            <label for="contactName">Name</label>
-            <input id="contactName" name="name" type="text" autocomplete="name" required>
-          </div>
-          <div class="form-field">
-            <label for="contactEmail">Email</label>
-            <input id="contactEmail" name="email" type="email" autocomplete="email" required>
-          </div>
-          <div class="form-field full">
-            <label for="contactSubject">Subject</label>
-            <input id="contactSubject" name="subject" type="text" required>
-          </div>
-          <div class="form-field full">
-            <label for="contactMessage">Message</label>
-            <textarea id="contactMessage" name="message" required></textarea>
-          </div>
-        </div>
-        <button type="submit">Create Email Message</button>
-        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-      </form>
     </div>
   </section>
 
@@ -2092,30 +1959,6 @@
           navLinks.classList.remove('open');
           navToggle?.setAttribute('aria-expanded', 'false');
           if (navToggle) navToggle.innerHTML = '<i class="bi bi-list"></i>';
-        });
-
-        /* ===== Contact form email draft ===== */
-        const contactForm = document.getElementById('contactForm');
-        const formStatus = document.getElementById('formStatus');
-
-        contactForm?.addEventListener('submit', event => {
-          event.preventDefault();
-
-          if (!contactForm.checkValidity()) {
-            contactForm.reportValidity();
-            return;
-          }
-
-          const formData = new FormData(contactForm);
-          const name = String(formData.get('name') || '').trim();
-          const email = String(formData.get('email') || '').trim();
-          const subject = String(formData.get('subject') || '').trim();
-          const message = String(formData.get('message') || '').trim();
-          const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
-          const mailto = `mailto:adarshpalcsjm1@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-
-          if (formStatus) formStatus.textContent = 'Opening your email app with the message ready to send…';
-          window.location.href = mailto;
         });
       });
 
